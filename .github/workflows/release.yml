@@ -78,6 +78,7 @@ jobs:
         with:
           toolchain: stable
           cache: true
+          build-warnings: allow
 
       - name: Shallow clone upstream Vector tag
         run: |
